@@ -1,0 +1,5 @@
+### JavaScript(JS)
+*[Meeta 매니저(간단 정리)](https://blog.meeta.io/10)
+*[Meeta 매니저(간단 정리)](https://blog.meeta.io/10)
+### OS(운영체제)
+*[FreeRTOS 라이브러리 정리 kocoafab](https://kocoafab.cc/tutorial/view/609)
