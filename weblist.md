@@ -34,7 +34,6 @@
 * [구글 검색을 위한 팁](http://it.donga.com/15251/)
 
 ### 읽은 만한 좋은 기사
-* [AI 대학원 3곳 문연다](https://m.news.naver.com/read.nhn?mode=LSD&sid1=001&oid=023&aid=0003444052
 * [은행 시스템 첨단화](http://m.hankookilbo.com/News/ReadAMP/201903251066795451?did=FA&dtype=&dtypecode=&prnewsid=&__twitter_impression=true)
 * [깃 허브로 취업하기](https://sujinlee.me/professional-github/?fbclid=IwAR2pRxZ697ankmpKQuuW9dqn7Uc1SBSZniKuh-swqQjipQfZTbCH2-1b42Y)
 
