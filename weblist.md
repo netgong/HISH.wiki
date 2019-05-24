@@ -2,6 +2,12 @@
 #### 전체 웹 관련
 * [생활 코딩](https://opentutorials.org/course/3083)
 
+### Git & GitHub 관련
+* [==>>>아주 좋은 생활코딩 Git 유투브 강좌](GitOpentutorials)
+* [초보자를 위한 Git&GitHub 슬라이드]( https://www.slideshare.net/jayjin0427/git-github-145104268)
+* [빠른 Git 유투브 강좌](https://www.youtube.com/watch?v=xIydJ53nnqY)
+* [간단 git](https://dalhav.github.io/2019/03/20/make-githubpages/)
+
 #### JavaScript(JS)
 * [Meeta 매니저(간단 정리)](https://blog.meeta.io/10)
 * [Meeta 매니저(간단 정리)](https://blog.meeta.io/10)
@@ -11,14 +17,6 @@
 * [Docker](https://tech.ssut.me/what-even-is-a-container/amp/?__twitter_impression=true)
 * [Docket PDF 자료](https://drive.google.com/file/d/1YFkrxL4qX2112li_2YXMUPfK5c9VrJRQ/edit)
 * [개념정리 블로그](https://brunch.co.kr/@toughrogrammer/15)
-
-### Git & GitHub 관련
-* [==>>>아주 좋은 생활코딩 Git 유투브 강좌](GitOpentutorials)
-* [초보자를 위한 Git&GitHub 슬라이드]( https://www.slideshare.net/jayjin0427/git-github-145104268)
-* [빠른 Git 유투브 강좌](https://www.youtube.com/watch?v=xIydJ53nnqY)
-* [간단 git](https://dalhav.github.io/2019/03/20/make-githubpages/)
-
-
 
 ### 소프트웨어 개발 관련
 * [웹 개발자 로드맵](https://github.com/devJang/developer-roadmap/blob/master/readme.md)
