@@ -9,6 +9,7 @@
 ### OS(운영체제)
 * [FreeRTOS 라이브러리 정리 kocoafab](https://kocoafab.cc/tutorial/view/609)
 * [Docker](https://tech.ssut.me/what-even-is-a-container/amp/?__twitter_impression=true)
+* [Docket PDF 자료](https://drive.google.com/file/d/1YFkrxL4qX2112li_2YXMUPfK5c9VrJRQ/edit)
 * [개념정리 블로그](https://brunch.co.kr/@toughrogrammer/15)
 
 ### Git & GitHub 관련
