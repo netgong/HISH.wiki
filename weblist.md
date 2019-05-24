@@ -8,6 +8,7 @@
 * [개념정리 블로그](https://brunch.co.kr/@toughrogrammer/15)
 
 ### Git & GitHub 관련
+* [==>>>아주 좋은 생활코딩 Git 유투브 강좌](GitOpentutorials)
 * [초보자를 위한 Git&GitHub 슬라이드]( https://www.slideshare.net/jayjin0427/git-github-145104268)
 * [빠른 Git 유투브 강좌](https://www.youtube.com/watch?v=xIydJ53nnqY)
 * [간단 git](https://dalhav.github.io/2019/03/20/make-githubpages/)
