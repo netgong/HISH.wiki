@@ -7,7 +7,7 @@
 4. 주자
 
 ### Git 사용법을 모른다면 바로 이곳을 ....
-[생활코딩 유투브 강좌](GitOpentutorials)
+[[생활코딩 유투브 강좌]](GitOpentutorials)
 
 ### 페이지 생성을 위한 명명 규칙
 [[여기 있음](WikiPageNameRule_34543F)]
