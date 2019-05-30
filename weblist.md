@@ -40,4 +40,5 @@
 ### 읽은 만한 좋은 기사
 * [은행 시스템 첨단화](http://m.hankookilbo.com/News/ReadAMP/201903251066795451?did=FA&dtype=&dtypecode=&prnewsid=&__twitter_impression=true)
 * [깃 허브로 취업하기](https://sujinlee.me/professional-github/?fbclid=IwAR2pRxZ697ankmpKQuuW9dqn7Uc1SBSZniKuh-swqQjipQfZTbCH2-1b42Y)
+* [vim 이야기](https://bengi.kr/)
 
